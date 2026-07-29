@@ -8,3 +8,8 @@ arxiv
 wikipedia
 langchain-tavily
 langgraph-cli[inmem]
+transformers
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langsmith
